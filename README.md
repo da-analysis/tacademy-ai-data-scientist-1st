@@ -32,7 +32,13 @@ Issue → 브랜치 → PR → 리뷰 → 병합 순서로 진행합니다. 작�
 
 ## 참여자
 
-멘티의 이름과 GitHub ID는 공유 명단을 확인한 뒤 기재합니다. 저장소 접근 권한도 ID 확인 후 부여합니다.
+| 구분 | 이름 | GitHub |
+| --- | --- | --- |
+| 멘토 | 이상열 | [@syleeie2310](https://github.com/syleeie2310) |
+| 멘티 | 박세환 | [@komy1122](https://github.com/komy1122) |
+| 멘티 | 김인수 | [@insooalphalab](https://github.com/insooalphalab) |
+| 멘티 | 윤지석 | [@yjs-hub-1](https://github.com/yjs-hub-1) |
+| 멘티 | 안예환 | [@yehwan-ahh](https://github.com/yehwan-ahh) |
 
 ## 참고
 
