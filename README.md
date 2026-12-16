@@ -47,3 +47,8 @@ Issue → 브랜치 → PR → 리뷰 → 병합 순서로 진행합니다. 작�
 - [Issue 목록](https://github.com/da-analysis/tacademy-ai-data-scientist-1st/issues)
 - [PR 목록](https://github.com/da-analysis/tacademy-ai-data-scientist-1st/pulls)
 - [기존 협업 방식 참고 저장소](https://github.com/da-analysis/asac_10_dataanalysis)
+
+## Contributors
+
+*syleeie*
+
