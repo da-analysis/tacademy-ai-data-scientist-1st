@@ -50,5 +50,5 @@ Issue → 브랜치 → PR → 리뷰 → 병합 순서로 진행합니다. 작�
 
 ## Contributors
 
-*syleeie*, *insooalphalab*, *yehwan-ahh*, *yjs-hub-1*
+*syleeie*, *insooalphalab*, *yehwan-ahh*, *yjs-hub-1*, *komy1122* 
 
